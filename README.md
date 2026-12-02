@@ -115,7 +115,3 @@ I am interested in AI-agent engineering, harness design, applied AI automation a
 - **Website:** [foviq.com](https://foviq.com/)
 - **Location:** Sangla Hill, Pakistan · available for remote work
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tamurtariq&show_icons=true&theme=tokyonight&hide_border=true" alt="Tamur Tariq's GitHub stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamurtariq&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages" height="150"/>
-</p>
