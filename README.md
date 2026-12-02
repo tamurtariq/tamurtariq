@@ -1,138 +1,121 @@
 <h1 align="center">Hi, I'm Tamur Tariq 👋</h1>
 
 <p align="center">
-  <b>AI Automation · Agentic AI · Business Process Automation · DevOps</b><br/>
-  I design AI agents and automation systems that take repetitive work off your team's plate,<br/>
-  and run them on infrastructure that stays up.
+  <b>AI agents · Agent harnesses · Applied AI systems · DevOps</b><br/>
+  I build evidence-grounded AI products and the harnesses that make agents observable,<br/>
+  reviewable, resumable and safe to use on real work.
 </p>
 
 <p align="center">
-  <a href="https://foviq.com/"><img src="https://img.shields.io/badge/Website-foviq.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="mailto:mm_tamur@outlook.com"><img src="https://img.shields.io/badge/Email-Hire%20me-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-2ea44f?style=for-the-badge" alt="Location"/>
-  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Contracts-8A2BE2?style=for-the-badge" alt="Open to work"/>
+  <a href="https://foviq.com/"><img src="https://img.shields.io/badge/AI%20publication-foviq.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FOVIQ"/></a>
+  <a href="mailto:mm_tamur@outlook.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Based%20in-Sangla%20Hill%2C%20Pakistan-2ea44f?style=for-the-badge" alt="Based in Sangla Hill, Pakistan"/>
 </p>
 
 ---
 
-## 🤖 What I do
+## What I build
 
-I help businesses replace manual, repetitive work with reliable AI-powered automation.
+My current work sits at the intersection of AI engineering, agent orchestration and production infrastructure.
 
-| Service | What you get |
-|---|---|
-| **AI agents & assistants** | Custom LLM agents that read, decide and act: support triage, research, reporting, log and incident analysis. |
-| **Business process automation** | Lead capture → CRM → follow-up, invoicing, onboarding, approvals, spreadsheet and data clean-up, report generation. |
-| **Workflow integrations** | Connect your tools (email, Sheets, CRMs, chat, databases, payment and POS systems) with APIs, webhooks and no-code/low-code glue. |
-| **RAG & knowledge assistants** | Chatbots grounded in your own documents, so answers are sourced rather than guessed. |
-| **AI content & SEO pipelines** | Research → draft → fact-check → human review → publish, with a person always approving before anything goes live. |
-| **DevOps & cloud automation** | CI/CD, containers, Kubernetes, infrastructure as code and monitoring, so the automation you depend on is deployed properly. |
+- **Agent harnesses** with explicit plans, bounded actions, tool permissions, trace ledgers, evaluation gates, resumable state and human approval points.
+- **Evidence-grounded AI systems** that research, rank sources, map claims to evidence, verify outputs and hand work to a person for review.
+- **Local and on-device AI** for private retrieval, grounded question answering and offline workflows.
+- **Content and media pipelines** where specialist agents collaborate through documented artifacts while deterministic checks enforce quality and provenance.
+- **Production platforms** built with Python, TypeScript, Kotlin, Cloudflare, Supabase, containers, CI/CD and infrastructure automation.
 
----
+## Selected AI and agent work
 
-## 🧠 Featured work
+Most of this work is under active development in private repositories. These summaries reflect the current project state.
 
-> Several of my larger projects are in private repositories for client or commercial reasons. The summaries below describe what they do; I'm happy to walk through them on a call.
+| Project | What it demonstrates | Current state |
+|---|---|---|
+| **Agentic SDLC harness** | Commander-and-worker coding workflow with trace IDs, model separation, token and cost caps, protected stops, evaluations and draft-PR-only delivery. | Core OpenCode harness built. Rollout and evaluation phases continue. |
+| **Editorial coworker harness** | Shared agent control plane for three publications. It plans from an intent, selects reusable skills, records evidence and decisions, enforces action budgets, and hands drafts to an operator. | Multi-site engine, operations and regression tooling built. Runtime adapters, live dispatch and release acceptance remain in progress. |
+| **EIA Agent Orchestrator** | Evidence-Informed Authoring pipeline with bounded research, source ranking, claim-to-source mapping, verification, Planner/Critic review, provenance records and a SaaS API. | Working CLI and API with deterministic, OpenAI and local-model paths. |
+| **FOVIQ publishing pipeline** | Claude-driven research and editorial workflow from topic queue through fact-checking, editing and review. Database rules prevent pipeline-authored work from publishing without human approval. | Live publication and working pipeline. An agent-harness series is underway. |
+| **Thingwink Studio** | Six-worker production system for researched explainer videos. Episode manifests make runs resumable, while script, media, caption, rights and release gates bind approvals to exact artifacts. | Five reviewed local release packages. Owner-operated publishing remains pending. |
+| **Rumi Shorts harness** | Resumable production for rights-safe poetry Shorts with verified public-domain text, original visuals, audio checks and experiment tracking. | Active production system, recently accelerated through caching and a single command entry point. |
+| **Palm Static media harness** | Rights-led agent pipeline that discovers eligible gameplay footage, scores moments, produces transformed Shorts and requires approval before upload. | Active daily experimentation with a strict source ledger and quality gate. |
+| **On-device learning assistant** | Android/Kotlin app that imports PDFs, creates real on-device embeddings, performs hybrid retrieval, abstains when evidence is weak and streams cited answers from a resident model. | Grounded Q&A vertical slice built and measured on a Pixel 6a. Education, vision and release milestones continue. |
 
-### AI & automation systems
-- **[Foviq App](https://app.foviq.com/)**: an AI wellness app that builds a fresh workout, meal plan and recovery target every day, shaped by your menstrual cycle and how you feel.
-- **[Foviq Studio](https://design.foviq.com/)**: web design and development for business owners: fast, mobile-first custom sites built to bring in leads.
-- **[Style by Foviq](https://style.foviq.com/)**: a fashion, beauty and lifestyle content site.
-- **AI SEO and backlinking platform** ([foviq.com](https://foviq.com/)): an AI-assisted growth platform that automates SEO research, content workflows and outreach for businesses.
-- **Multi-agent content pipeline**: a Claude sub-agent pipeline (scout → strategist → writer → fact-checker → editor → SEO) that drafts articles into a human review queue. Nothing publishes without sign-off.
-- **AI log and upgrade reviewer**: an agent that reads application logs and system events during upgrades, flags anomalies and summarises what needs attention.
-- **AI coding-agent harness**: tooling for orchestrating AI coding agents on real repositories with guardrails.
-- **Local-LLM education app (Android/Kotlin)**: a mobile learning app powered by an on-device language model, so it works offline and keeps data private.
-- **AI writing assistant**: a Python tool that turns notes into structured guides and documentation.
+## Products and platforms
 
-### Open-source and public projects
+### [FOVIQ](https://foviq.com/)
+
+An evidence-first AI engineering publication covering agent patterns, tools, research, work and society. The platform includes:
+
+- an Astro public site on Cloudflare
+- a React/Vite admin application
+- Supabase Postgres, Auth, Storage and Row Level Security
+- a local multi-stage content pipeline with source-quality, completeness and human-review gates
+
+The current roadmap is shifting the publication toward original AI engineering measurements, agent-harness guides, model/tool comparisons and cost-per-successful-task research.
+
+### [FOVIQ Studio](https://design.foviq.com/)
+
+A live web-design service and a second product line for editable operations toolkits. The service site includes lead capture, editorial content and Cloudflare infrastructure. The toolkit storefront and product factory have six locally validated packages, reproducible manifests, browser and accessibility coverage, signed-release checks and staged commerce tooling. Public launch of the toolkit catalog is awaiting the remaining owner and provider gates.
+
+### Foviq wellness app
+
+A privacy- and safety-led wellness product with cycle-aware planning, nutrition, workouts, coaching and education. The Next.js/Supabase application has a substantial product surface and a formal launch-gate program. The next scope includes AI Coach, notifications and PWA work, reports and administrative content tools.
+
+### Style by Foviq
+
+An Astro fashion and lifestyle publication with content collections, Cloudflare Pages Functions, D1, email workflows, structured data, RSS and Pinterest support.
+
+## In the queue
+
+- **FOVIQ original research** — measured agent-harness engineering, AI cost per successful task and coding-agent comparisons, supported by pillar guides and an internal-link graph.
+- **FOVIQ Studio launch** — close licensing, hosted Cloudflare and Polar sandbox gates, then bind and sign the first commercial release.
+- **On-device EdTech** — educator evaluation, curriculum tagging, quizzes, spaced repetition, calibrated multimodal routing and staged release hardening.
+- **Leadforge** — local lead discovery and qualification for businesses without websites, followed by reviewed mock homepages and outreach drafts.
+- **AI exam-prep publishing** — an LLM-agnostic, source-vetted pipeline for grounded study notes, questions and study plans.
+- **Open-source contribution harness** — discover, triage and draft issue fixes with caps, sandbox guidance and a literal human approval gate before a PR can be submitted.
+
+## Public repositories
+
 | Project | Description |
 |---|---|
-| [spreadsheet-health-checker](https://github.com/tamurtariq/spreadsheet-health-checker) | TypeScript tool that scans spreadsheets for errors, inconsistencies and data-quality problems. |
+| [spreadsheet-health-checker](https://github.com/tamurtariq/spreadsheet-health-checker) | TypeScript/Astro tool that scans spreadsheets for formula, formatting and data-quality problems. |
 | [Expense-Tracker-PWA](https://github.com/tamurtariq/Expense-Tracker-PWA) | Offline-first, mobile-friendly expense tracker built with vanilla JavaScript. |
-| [kubeadm-multi-master](https://github.com/tamurtariq/kubeadm-multi-master) | Bash automation for a highly available multi-master Kubernetes cluster. |
-| [docker_swarm_setup-ansible](https://github.com/tamurtariq/docker_swarm_setup-ansible) | Ansible playbooks to provision Docker Swarm nodes with Portainer. |
+| [kubeadm-multi-master](https://github.com/tamurtariq/kubeadm-multi-master) | Bash automation for a highly available Kubernetes control plane. |
+| [docker_swarm_setup-ansible](https://github.com/tamurtariq/docker_swarm_setup-ansible) | Ansible automation for Docker Swarm nodes and Portainer. |
 | [dotnet-app-haproxy](https://github.com/tamurtariq/dotnet-app-haproxy) | Clustered .NET deployment on Linux behind HAProxy. |
-| [mysql_timed_backup](https://github.com/tamurtariq/mysql_timed_backup) | Scheduled MySQL backups with automatic clean-up of old copies. |
-| [netbox-docker](https://github.com/tamurtariq/netbox-docker) | NetBox (IPAM/DCIM) deployed with Docker Compose. |
+| [mysql_timed_backup](https://github.com/tamurtariq/mysql_timed_backup) | Scheduled MySQL backups with retention cleanup. |
+| [netbox-docker](https://github.com/tamurtariq/netbox-docker) | NetBox IPAM/DCIM deployment with Docker Compose. |
 | [moodle-setup-main](https://github.com/tamurtariq/moodle-setup-main) | Scripted Moodle LMS installation. |
 
----
+## Engineering principles
 
-## 🛠️ Tech stack
+- **Evidence is part of the output.** Claims, decisions and approvals should point to inspectable sources or artifacts.
+- **Agents operate inside a contract.** Tools, budgets, permissions, stop conditions and deliverables belong in the harness.
+- **State should survive the session.** Plans, manifests, ledgers and receipts make work resumable and auditable.
+- **Deterministic gates protect probabilistic work.** Tests, schemas, hashes and policy checks catch failures that model review can miss.
+- **People retain consequential authority.** Publishing, releases, spending and external submissions stay behind explicit approval gates.
 
-**AI & agents**
+## Core stack
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-555?style=flat-square)
+**AI and agents**  
+Python · TypeScript · OpenAI · Claude · Gemini · Ollama · LiteRT-LM · ONNX Runtime · RAG · MCP · agent evaluation
 
-**Automation & integrations**
+**Applications and data**  
+Next.js · Astro · React · Kotlin · FastAPI · Supabase · PostgreSQL · SQLite · Cloudflare Workers/Pages/D1
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs%20%26%20Webhooks-009688?style=flat-square)
-
-**Web & data**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-
-**DevOps & cloud**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![HAProxy](https://img.shields.io/badge/HAProxy-106DA9?style=flat-square)
+**Infrastructure**  
+Docker · Kubernetes · Terraform · Ansible · GitHub Actions · GitLab CI · Jenkins · Linux · HAProxy
 
 ---
 
-## 💡 How I work
+## Let's talk
 
-- **Human in the loop by default.** AI drafts and recommends; people approve anything high-impact.
-- **Start with the workflow, not the model.** I map the process first, automate the boring 80%, and only add AI where it earns its keep.
-- **Production-minded.** Logging, retries, secrets management, cost limits and monitoring are part of the build, not an afterthought.
-- **Clear scope and communication.** Fixed deliverables, short feedback loops and documentation you can hand to your team.
+I am interested in AI-agent engineering, harness design, applied AI automation and the infrastructure required to run these systems reliably.
 
----
-
-## 🚀 Typical projects I can take on
-
-- Automate lead intake, qualification and CRM follow-up
-- Build an AI assistant trained on your documents, FAQs or SOPs
-- Auto-generate reports, summaries and invoices from your data
-- Set up email, WhatsApp or chat triage with AI-drafted replies
-- Clean, validate and reconcile spreadsheets at scale
-- Containerise and deploy your app with a CI/CD pipeline
-- Monitor logs and incidents with an AI agent that explains what went wrong
-
----
-
-## 📫 Let's talk
-
-Got a process that eats hours every week? Tell me about it.
-
-- 📧 **Email:** [mm_tamur@outlook.com](mailto:mm_tamur@outlook.com)
-- 🌐 **Website:** [foviq.com](https://foviq.com/)
-- 📍 **Based in:** Sangla Hill, Pakistan (working with clients remotely)
+- **Email:** [mm_tamur@outlook.com](mailto:mm_tamur@outlook.com)
+- **Website:** [foviq.com](https://foviq.com/)
+- **Location:** Sangla Hill, Pakistan · available for remote work
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tamurtariq&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamurtariq&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=tamurtariq&show_icons=true&theme=tokyonight&hide_border=true" alt="Tamur Tariq's GitHub stats" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamurtariq&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages" height="150"/>
 </p>
