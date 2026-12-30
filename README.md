@@ -14,6 +14,21 @@
 
 ---
 
+## Open-source tools for coding agents
+
+I build small command-line tools to answer three questions that come up when I run coding agents on real projects.
+
+| Project | What can I check? | Release |
+| --- | --- | --- |
+| [**PatchTrial**](https://github.com/tamurtariq/patchtrial) | Did a new agent instruction improve the result? Run paired checks, examine regressions and keep unseen cases for the final decision. | [Python · Alpha](https://github.com/tamurtariq/patchtrial/releases/tag/v0.1.0a1) |
+| [**ProcBox**](https://github.com/tamurtariq/procbox) | Did the right server stop? Track the process tree and verify port release on Windows, Linux and WSL2. | [Go · Alpha](https://github.com/tamurtariq/procbox/releases/tag/v0.6.0-alpha.1) |
+| [**FailRecall**](https://github.com/tamurtariq/failrecall) | Did a shorter test log keep the evidence needed to fix the failure? Check retained diagnostics across seven test formats. | [Python · v0.5](https://github.com/tamurtariq/failrecall/releases/tag/v0.5.0) |
+
+All three tools are MIT licensed. If you try one, I’d like to hear what failed, which version you ran and how to reproduce it.
+
+**PageRoost · OS project in progress**
+I’m exploring how Linux microVMs can keep coding sessions alive within a memory budget. The current work covers session recovery, guest memory and resource limits on a single KVM host.
+
 ## What I build
 
 My current work sits at the intersection of AI engineering, agent orchestration and production infrastructure.
@@ -40,6 +55,14 @@ Most of this work is under active development in private repositories. These sum
 | **On-device learning assistant** | Android/Kotlin app that imports PDFs, creates real on-device embeddings, performs hybrid retrieval, abstains when evidence is weak and streams cited answers from a resident model. | Grounded Q&A vertical slice built and measured on a Pixel 6a. Education, vision and release milestones continue. |
 
 ## Products and platforms
+
+### [FOVIQ Tools](https://tools.foviq.com/)
+
+Browser tools for checking spreadsheet quality, comparing workbooks and cleaning lead lists, alongside my open-source developer tools.
+
+### [FOVIQ Care](https://care.foviq.com/)
+
+A Texas child care finder that helps families narrow their search by hours, age group and subsidy options.
 
 ### [FOVIQ](https://foviq.com/)
 
@@ -73,7 +96,7 @@ An Astro fashion and lifestyle publication with content collections, Cloudflare 
 - **AI exam-prep publishing** — an LLM-agnostic, source-vetted pipeline for grounded study notes, questions and study plans.
 - **Open-source contribution harness** — discover, triage and draft issue fixes with caps, sandbox guidance and a literal human approval gate before a PR can be submitted.
 
-## Public repositories
+## More public repositories
 
 | Project | Description |
 |---|---|
