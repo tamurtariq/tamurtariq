@@ -26,7 +26,7 @@ I build small command-line tools to answer three questions that come up when I r
 
 All three tools are MIT licensed. If you try one, I’d like to hear what failed, which version you ran and how to reproduce it.
 
-**PageRoost · OS project in progress**
+**[PageRoost](https://github.com/tamurtariq/pageroost) · OS project in progress**
 I’m exploring how Linux microVMs can keep coding sessions alive within a memory budget. The current work covers session recovery, guest memory and resource limits on a single KVM host.
 
 ## What I build
