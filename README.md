@@ -45,6 +45,7 @@ Most of this work is under active development in private repositories. These sum
 
 | Project | What it demonstrates | Current state |
 |---|---|---|
+| **Business Finder** | Research agents compare demand and check sources to decide which business ideas merit a small trial. | Local research prototype. |
 | **Agentic SDLC harness** | Commander-and-worker coding workflow with trace IDs, model separation, token and cost caps, protected stops, evaluations and draft-PR-only delivery. | Core OpenCode harness built. Rollout and evaluation phases continue. |
 | **Editorial coworker harness** | Shared agent control plane for three publications. It plans from an intent, selects reusable skills, records evidence and decisions, enforces action budgets, and hands drafts to an operator. | Multi-site engine, operations and regression tooling built. Runtime adapters, live dispatch and release acceptance remain in progress. |
 | **EIA Agent Orchestrator** | Evidence-Informed Authoring pipeline with bounded research, source ranking, claim-to-source mapping, verification, Planner/Critic review, provenance records and a SaaS API. | Working CLI and API with deterministic, OpenAI and local-model paths. |
@@ -63,6 +64,10 @@ Browser tools for checking spreadsheet quality, comparing workbooks and cleaning
 ### [FOVIQ Care](https://care.foviq.com/)
 
 A Texas child care finder that helps families narrow their search by hours, age group and subsidy options.
+
+### FOVIQ Cranes · In progress
+
+A bilingual project for people seeking crane services in Texas. Customers and service providers can submit inquiries in English or Spanish.
 
 ### [FOVIQ](https://foviq.com/)
 
